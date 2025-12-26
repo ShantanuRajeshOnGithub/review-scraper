@@ -1,0 +1,596 @@
+[
+  {
+    "title": "Their billing practices are misleading",
+    "review": "Their billing practices are misleading. When I upgraded to the Pro features, I expected only my account to be charged. Instead, Slack automatically added every user in my workspace to the monthly bill, significantly increasing the cost. Why can't their billing model be more transparent, like Office 365, where you purchase licenses and assign them to specific users who need the upgraded features?",
+    "date": "2024-12-17",
+    "source": "trustpilot"
+  },
+  {
+    "title": "No support for legacy OSX or older browers.",
+    "review": "I am really disappointed that Slack does not support older OSX and even legacy browsers. We pay a premium for 30 users, but Slack has forced us to update our OSX systems, resulting in downtime at my agency and trouble communicating for the last week. Many staff don't use the app, but the browser version, so I really don't see why they should block access. Very very p*ssed off.",
+    "date": "2024-10-24",
+    "source": "trustpilot"
+  },
+  {
+    "title": "It took me 15 minutes to deactivate ONE…",
+    "review": "It took me 15 minutes to deactivate ONE account. Trying to make my way through the Slack menu is like a schizophrenia simulation.",
+    "date": "2024-10-23",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Thieves",
+    "review": "I deactivated my account and they continue to charge me for monthly subscription by force. They are actual thieves.",
+    "date": "2024-10-19",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack and sales force hate their…",
+    "review": "Slack and sales force hate their customers and their customers hate them.  Hear me out.  There are some mega corporations with multi national staff, big budgets and complex it rules and maybe just maybe these guys are right for slack. But if you surveyed businesses under $10 million in revenue with under 100 employees or you asked the employee (users) of slack and sales force what they think and the star reviews would go to 1. They wine and dine the big guys, host fancy lunches, golf tournaments and events …But they absolutely suck at client support.   If you stick with their free version you might as well use another free app like discord and whatever you do, don’t go to their enterprise contracts.  They’ll give you a sales rep long enough to lock you down on a contract and you will never receive any support. Their AI features suck , they over sell capabilities that don’t exist and if you are a mobile user they don’t even stand a chance at being useful. I’ve never been more unimpressed with a company with this size and valuation. Small business owners must steer clear of this trap.  There are much better solutions with companies that actual value their clients",
+    "date": "2024-09-26",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Meh collaboration app",
+    "review": "I have a love-hate relationship with Slack. On one hand, it's great that everyone I need to work with is already using it, making it a one-stop shop for all my professional conversations. But on the other hand, the notification system is a constant source of frustration. Despite considering myself pretty tech-savvy, I can't seem to get my phone to alert me properly when new messages come in. I've lost count of how many times I've tweaked the settings, only to still miss important updates. It's a shame because Slack could be an amazing tool if it weren't for this annoying flaw. As it stands, it's just a mediocre app that I use because, well, everyone else does.",
+    "date": "2024-09-06",
+    "source": "trustpilot"
+  },
+  {
+    "title": "This app has revolutionized my work…",
+    "review": "This app has revolutionized my work life with its seamless collaboration tools and easy-to-use interface",
+    "date": "2024-08-23",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Sneaky business practice",
+    "review": "Sneaky business practice. I signed up recently to test it out and a few days later they upgraded my account to a pro trial without my consent. The issue with this is if your team members start using pro services without knowing then you are basically force to pay for pro to keep any work that was done. I find this wrong. One thing is offering the customer a free pro trial and another thing is changing your account status without your permission. Sneaky.",
+    "date": "2024-08-10",
+    "source": "trustpilot"
+  },
+  {
+    "title": "So far so good",
+    "review": "So far so good. Good GUI design and easy to login and chat. The only thing is the thread could be better designed to be more visible.",
+    "date": "2024-08-02",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Pretty too much expensive for the…",
+    "review": "Pretty too much expensive for the features offered.",
+    "date": "2024-07-09",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack used to be amazing - no more",
+    "review": "Slack used to be amazing, now it's a complete mess. No idea why they took something that worked and made it almost unworkable. Much more difficult to keep track of messages, get notifications but not sure where from, threads that aren't useful as they don't keep a track of everything. Contacts disappear, get reordered so you don't know where to look for them.",
+    "date": "2024-07-09",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Worst customer service experience.",
+    "review": "I have requested multiple times, over the course of nearly 5 months now, that the Slack support team cancel my membership. They have repeatedly ignored my requests and continually charged me. I am beyond frustrated and do not know what to do. Does anyone know if there is consumer protection I can contact?",
+    "date": "2024-06-12",
+    "source": "trustpilot"
+  },
+  {
+    "title": "It just gets more and more terrible…",
+    "review": "It just gets more and more terrible over time. I truly wish this company never would have been caught in the spiralweb of utter crap that is Salesforce.With every release, it gets buggier, quirkier, worse UI/UX, more and more signs of giga corporate teams and traditional Salesforce culture and mortgage driven development.It feels no one at Slack knows and loves product anymore, and simple things like messaging multiple people are just an insane chore. Please for the love of god, fire whoever is in charge and get someone that knows what they are doing.",
+    "date": "2024-06-10",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Quite useful to me!",
+    "review": "Not sure why it has such bad reviews. For communication and simple team management tools, I find it quite useful. It's easy to use, beginner or not, and you can organize members and chats with ease. I've been using it for a couple of years now and no regrets.",
+    "date": "2024-06-05",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Wish it would be better",
+    "review": "Wish it would be betterThe threats opened on the side bar are confusing, they are a part of the main conversation and they disappear and hatd to track on the side bar.",
+    "date": "2024-05-16",
+    "source": "trustpilot"
+  },
+  {
+    "title": "The deregistration process has been…",
+    "review": "The deregistration process has been made complex on purpose and there is no tolerance when it comes to mistakes . Really a typical American service , rip off !",
+    "date": "2024-05-03",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Used to be THE GO TO app",
+    "review": "Used to be THE GO TO app, now it's not usable anymore. Setting up a free plan specifically so that I can still lances all files and chats after a \"30 day pro trial\". Slack still \"upgrades\" it automatically without my consent. After a month I cannot see my old chats without paying. Did EA Games buy them out? LOL. Guess we're finding something new.",
+    "date": "2024-03-13",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Ive enjoyed it so far",
+    "review": "Ive enjoyed it so far. signing up for the paid plan on the discount was key. could be cheaper, but other than that no complaints.",
+    "date": "2024-02-13",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I've been using the app for 4 years and…",
+    "review": "I've been using the app for 4 years and now I can't imagine myself without Slack anymore. The free version is enough to use the app for our startup. Sometimes the app glitches, but that goes away quickly.",
+    "date": "2024-01-03",
+    "source": "trustpilot"
+  },
+  {
+    "title": "It is one of the easiest tool for…",
+    "review": "It is one of the easiest tool for communication easy to use...",
+    "date": "2023-12-28",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Communication tool",
+    "review": "Best part is the communication with team at different locations. Multiple channels can be easily handled and can set multiple meetings. Audio and video connectivity is great.",
+    "date": "2023-12-27",
+    "source": "trustpilot"
+  },
+  {
+    "title": "The tool is handy",
+    "review": "The tool is handy, especially for work... However, the recent update is not user-friendly at all. It took me some time to get used to it.",
+    "date": "2023-12-22",
+    "source": "trustpilot"
+  },
+  {
+    "title": "The MacOS app is really buggy and…",
+    "review": "The MacOS app is really buggy and crashes way too frequently.",
+    "date": "2023-12-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Your business won't slack:)",
+    "review": "I think it‘s the best messenger for businesses and corporate communications.All the separate workspaces for various tasks make it  very versatile for employees.It is also upgradable for a certain subscription fee.",
+    "date": "2023-12-14",
+    "source": "trustpilot"
+  },
+  {
+    "title": "We have been using Slack for the past 4…",
+    "review": "We have been using Slack for the past 4 years and I honestly don’t know how we would function without it. If you are a remote team and don’t use slack, you are doing yourself a disservice!",
+    "date": "2023-12-14",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Great tool",
+    "review": "Great tool, we are using it on a daily basis for team communication, but it's too expensive. The new design is really bad",
+    "date": "2023-11-12",
+    "source": "trustpilot"
+  },
+  {
+    "title": "It's decent but expensive",
+    "review": "We have been using Slack for over 3 years and overall, it's definitely an important part of our tech stack to function efficiently. There's been quite a few changes over this period of time and most for the better. The latest UI is a bit annoying to say the least though. I don't like I only have a year on attachments as well. Overall, I feel like Slack would benefit from having some cheaper plans available so it can be utilized better by smaller businesses. We're forced to have to multiple workplaces because of the costs.",
+    "date": "2023-10-24",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Please revert the UI back to the old design",
+    "review": "Everything that everyone else has already said. There is no justification for the jarring, convoluted UX mess that is the redesign. It makes people's lives even more miserable when they are already chained to their screens. Please revert the UI changes. Hopefully you are able to reflect on the public response and not decide to double down on a mistake (which happens).",
+    "date": "2023-10-19",
+    "source": "trustpilot"
+  },
+  {
+    "title": "They vandalised it",
+    "review": "I used to tolerate Slack as it's forced on me at work. The threading is horrible.But the new UI design is horrendous. It's made an unpleasant experience close to unusable. What were you thinking? I'm not averse to change. For the better. I am averse to vandalism. You've ruined it. Read the other comments. There is nothing I can do now that I couldn't do before. There are many things that are harder now, though.",
+    "date": "2023-10-10",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Latest upgrade of Slack is a downgrade",
+    "review": "Latest upgrade of Slack is a downgrade. It refuses to accept settings for notification so that I am prompted for every message in a thread when I want to be notified of DMs only. No support is available for this issue. I will advise management to switch solutions.",
+    "date": "2023-09-28",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I love using Slack",
+    "review": "I love using Slack, yeah changing the user experience is annoying but I would probably complain more if they never changed anything and didn't improve the product.  We've been using Slack for over five years now and we couldn't manage without it.",
+    "date": "2023-09-27",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Broken application",
+    "review": "The company completely redesigned the app, without regard to accessibility or obtaining user consent. The workspaces are hardly usable, text doesn't render correctly with appropriate contrast, features which were 1-click have now been buried 2 to 5 clicks deep and out of sight.",
+    "date": "2023-09-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Redesign is painful for those who…",
+    "review": "Redesign is painful for those who aren’t neurotypical. It’s busy, which makes it difficult for those with ADHD. It’s hard to find what you need. It’s no longer efficient. I’ve never downrated a company for a UI before- but considering we use this to work and make a living- why on earth did they fix what wasn’t broken?",
+    "date": "2023-09-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Bring back the old UI",
+    "review": "The new UI is very disruptive and anti productive. UI changes for communication tools should not happen suddenly, they should be incremental changes to ensure productivity of your customers does not get affected. Please bring back the old UI, there is zero value in the new one and it is negatively affecting our productivity. I hope the product team at slack can see this review",
+    "date": "2023-09-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Redesign is confusing and illegible",
+    "review": "Redesign is confusing and illegible. Three nested windows have a Droste effect of forcing you to look at the UI three times instead of at a single glance. Grab-space around the app window is reduced – you have to enlarge the app to get a hold of it. The design forces the user to make the window full screen which I suspect is the intention: to dominate your screen workspace like your new groovy work OS, right? Worst of all the grey text is now difficult to read against the different backgrounds and drop shadows and echoing levels of unnecessary boxes-within-boxes. It's fussy and deeply annoying to have this forced into my daily work life.",
+    "date": "2023-09-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Used to be good",
+    "review": "Used to be good, now they let designers run wild and they have an unusable product.",
+    "date": "2023-10-05",
+    "source": "trustpilot"
+  },
+  {
+    "title": "The UI redesign is a productivity killer",
+    "review": "The UI redesign is a major productivity killer.No idea what they were thinking when they put this update together but I can only assume at no point did they consider asking the user base to test it out first.  As a user in multiple workspaces this change has been a complete pain and has added a number of roadblocks to quickly swapping back and forth between different businesses/organisations Slack workspaces.",
+    "date": "2023-09-20",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Terrible redesign",
+    "review": "Terrible redesign.  As someone who freelances and belongs to 12 workspaces, this has complicated my day to day.  This was not a well thought out redesign.  They clearly didn't consider ALL use cases when designing this. Previous design was fine.  A little buggy at times but I would have given that version of Slack 4 stars as it made my workflow manageable.  Now, I am in a constant state of frustration.  Terrible move, Slack.",
+    "date": "2023-09-19",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Great until they redesigned workspaces…",
+    "review": "Great until they redesigned workspaces into a pile. You can no longer see which workspaces you have notifications from anymore (some are much more important than others). This should have never been rolled out and should get fixed asap.",
+    "date": "2023-09-15",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Artsy new design nukes productivity and sacrifices UX",
+    "review": "Totally nuked the design of the app with the latest update and have negatively affected my productivity. Lately, Slack has favored needless iterations on its product and has ultimately taken a step backwards in over designing and compromising UX for some flashy new face lift. Customizability is gone, gradients that create eye-melting font contrasts are rampant, toggling between workspaces isn't intuitive, the whole DM hover /click modal thing is atrocious.Why did you do this, what is the reasoning here?  It's all pretty cringe. Bring back the old design or at least allow users to opt for the previous design—this new update truly missed the mark.",
+    "date": "2023-09-15",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Their UI \"improvement\" isn't",
+    "review": "Their UI \"improvement\" isn't. I've lost screen real estate with no ability to remove it. It duplicates actions already in place. Whoever came up with the color schemes needs to see an eye doctor.",
+    "date": "2023-09-15",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Horrible Design and No Support to fix…",
+    "review": "Horrible Design and No Support to fix the problem! Support just responds that this is the new update and can’t go back to how it was. Out of luck! This has a huge impact on myself and everyone I work with and makes tasks longer and harder. Very disappointed in slack!",
+    "date": "2023-09-15",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack is the worst communication…",
+    "review": "Slack is the worst communication software on the market. They tried to copy discord and turn it into a business messaging system. All the stupid channels are ABOVE other users, so you have to scroll through all the channels just to find someone to message. And for some reason the last person you messaged dosnt show up at the top, it just gets randomly put back. Very unintuitive, annoying, half baked software.",
+    "date": "2023-09-13",
+    "source": "trustpilot"
+  },
+  {
+    "title": "7047$ charge for 73 days without any help from support",
+    "review": "Hello, atm slack charges me 7k$ for my company, but in almost 3 months i did not received support. My messages are ignored , last ticket is open without answer for 17 days Request #4988349, why should we stay with slack instead of any other platform ?1/5 of the year the support just ignores us. Request #4988349 17 days + Request #4909483 60 days, Request #4892429 was closed w/o answer 70 days ago. Request #4888035 72 days ago, Request #4885650 73 days ago.73 days im trying to get help and as far as i know you charge also for support, why should we pay and stay, when slack just do not cares about us as a clients ? 0 emails, 0 answers, 0 care for 7047$ is a bit odd for me.Update. Support never answered in a year. All tickets were closed. We did not pay. Just moved to bitrix24/7 with all 100+ workers.",
+    "date": "2024-06-24",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I've been using Slack for my team's…",
+    "review": "I've been using Slack for my team's communication and collaboration needs for the past couple of years, and I must say it's been a game-changer. The platform offers a seamless way to stay connected, share files, and discuss projects in real-time.",
+    "date": "2023-08-24",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Changing the way of communication",
+    "review": "Changing the way of communication. Ever since I started using it, I tend to think in a different way about workplace communication - async, reliable, personalized, communication as work basically. To put it more in practical terms:1. The concept of multiple workplaces does wonders for me, as well as the invitations of external collaborators. 2. I love the features of scheduling messages, as well as bookmarking them (saving as to-dos).3. I admire how innovative they stay - every quarter there's some new features that make my life easier. Overall, amazing and innovative product.",
+    "date": "2023-08-23",
+    "source": "trustpilot"
+  },
+  {
+    "title": "They haven't updated as much they should",
+    "review": "They haven't updated as much they should or as other tools have done",
+    "date": "2023-08-03",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Don't even give Slack a try - use MS Teams",
+    "review": "Why use Slack if there is Microsoft Teams?I used Slack for a while but after switching to Teams i asked me the question why, i didn't do that already months ago. So much better User-Interface and overall experience - now getting twice as fast with half memory consumption by the end of the year.Don't even give Slack a try - use MS Teams instead.",
+    "date": "2023-08-02",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Missed a meeting",
+    "review": "Missed a meeting.Co-worker suggested using Slack.We have since had three failed (online) meetings when one of us has turned up, but not the other.The notification emails include a random selection of four recent posts.  They do not include every post, including those setting up meetings.This platform is a waste of time.  The sooner the Millenials realize that, the better.UPDATE:  Now I cannot access correspondence more then 90 days old, because I don't have a paid account.  My co-worker encouraged use of Slack since she could not organize her emails.  I think she needs to read up on email filtering.  As a result, I have lost important documents and will have ask her to email them to me again.  This resriction was not made clear to me.  So it's even more of a waste of time than I thought.",
+    "date": "2023-10-29",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Overall good",
+    "review": "Overall good, but please do something about the notifications. They come as they please, often very late. I often don't see that there were messages addressed to me.",
+    "date": "2023-07-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Does everything my team needs",
+    "review": "Does everything my team needs. solid \"free\" plan for new orgs and small teams, but also tons of features worth upgrading for.",
+    "date": "2023-06-25",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack stole our money and finds it amusing",
+    "review": "We've had a very unfortunate experience with Slack, since they literally stole our money: back in March, our company's Slack account was inexplicably blocked, leaving us puzzled and frustrated. We attempted to seek clarification, but our inquiries were met with complete silence. Even worse, our request for a refund was blatantly ignored. It's truly mind-boggling how a company can disregard its customers in such a manner.Desperate for a resolution, I resorted to reaching out to them via email, providing detailed information about our predicament. Surprisingly, they responded promptly. However, as soon as I mentioned the account blockage and the outstanding refund, their replies abruptly ceased. It's almost comical how they conveniently sidestep the issue, leaving us in the dark.The whole thing has recently reached the peak point of its absurdity: they blocked my Twitter account after I commented on their post about the issues. The irony is that they privately messaged me, only to fall silent once again when I questioned the reasons behind the account blockage and the timeline for refunding our money.I strongly advise against dealing with these thieves. Their customer support is terrible; they simply ignore emails and dismiss customer concerns. It's the worst support I have ever encountered, and I've dealt with many companies around the world, so I have something to compare it to. Avoid this company of liars and thieves!",
+    "date": "2023-05-29",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Loving and hating it",
+    "review": "Loving and hating it. Still using it though.Let me disable the useless notifications in the chat, like the \"client is sleeping so we won't notify them\" YES I KNOW THAT CAN YOU PLEASE NOT WASTE USEFUL SCREEN-SPACE.",
+    "date": "2023-05-29",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Great application to manage a projects",
+    "review": "Great application to manage a projects, the platfrom is very friendly and easy to use",
+    "date": "2023-05-23",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I upgraded to Pro subscription to…",
+    "review": "I upgraded to Pro subscription to access old messages, having done this i wanted to revert to a Free subscription but they will not let me downgrade again as i am a member, not a Workspace Owner. I have been charged another £16 for a service i have already cancelled and they will not cancel unless the Owner does it. Extremely frustrating.",
+    "date": "2023-05-06",
+    "source": "trustpilot"
+  },
+  {
+    "title": "The operating system of my company",
+    "review": "The operating system of my company. I started using slack to chat with my partner and we gradually added more coworkers as we grew the team. However, the best thing about slack is the integrations that allow you to control the entire business from Slack. We have the integration with ClickUp to view tasks, with Google calendar to view and create events. And hubspot to receive messages from prospects. Without a doubt an indispensable application for our business.",
+    "date": "2023-05-06",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I find that Slack is super easy for…",
+    "review": "I find that Slack is super easy for use. I work for a company that uses slack and I really enjoy the features and how it keeps all of our departments connected.",
+    "date": "2023-05-02",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Was bad - Now even worse with the useless Huddle feature",
+    "review": "I'm going to simply copy and paste the last review, which I totally agree with:It sucksIt sucks, we use Teams and slack but slack has so many issues with it's user interface. It's illogical and clunky.Slack fulfilled a need with handy sketching and being able to call people quickly. It now takes too many clicks to call someone. Huddle is rubbish, not really sure what the thinking was behind that. Our company is now leaning towards team for our chat system.Plus my own comments:Unintuitive GUI - Everyone I know misses messages all the time, including myself. The GUI is so cluttered that you often miss messages, in a way that you never would, even with WhatsApp desktop.",
+    "date": "2023-04-26",
+    "source": "trustpilot"
+  },
+  {
+    "title": "It sucks",
+    "review": "It sucks, we use Teams and slack but slack has so many issues with it's user interface. It's illogical and clunky.  Slack fulfilled a need with handy sketching and being able to call people quickly. It now takes too many clicks to call someone. Huddle is rubbish, not really sure what the thinking was behind that. Our company is now leaning towards team for our chat system.",
+    "date": "2023-04-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I cancelled my subscription and got…",
+    "review": "I cancelled my subscription and got billed. Now I need to waste time AGAIN to find where I can cancel my subscription and where I can talk to customer support.RIP-OFF!!!",
+    "date": "2023-04-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "My team has found Slack to be an…",
+    "review": "My team has found Slack to be an exceptional communication tool, particularly due to its exceptional features, such as threaded messaging and video calls. These functionalities set it apart from other messaging apps, making it a highly effective tool for team collaboration. Additionally, I have found the Huddle on the platform to be incredibly useful and have become a personal favorite of mine. In conclusion, Slack is an excellent choice for teams seeking a robust and convenient communication tool.",
+    "date": "2023-04-05",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack is an outstanding communication…",
+    "review": "Slack is an outstanding communication tool for my team, thanks to its exceptional features such as video calls and threaded messaging. Compared to other messaging apps, these functionalities stand out and make it highly effective for team collaboration. Moreover, the bot apps available on the platform are incredibly handy and have become one of my personal favorites. Overall, Slack is an ideal choice for any team looking for a robust and convenient communication tool.",
+    "date": "2023-04-01",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Good for team collaboration",
+    "review": "Slack allows teams to communicate and collaborate in real-time, whether they are in the same office or working remotely. It provides a central hub for all communication and file sharing, making it easier to organize work and find important information. Additionally, Slack integrates seamlessly with a wide range of other tools and apps, making it a versatile solution for any team.One potential downside of Slack is that it can be overwhelming and distracting if not used properly. With constant notifications and messages, it's easy to get sidetracked and lose focus on important tasks. Additionally, while Slack is a great tool for team collaboration, it may not be suitable for more complex project management tasks. However, these limitations can be overcome by using Slack in conjunction with other tools and by setting clear communication guidelines within the team.",
+    "date": "2023-03-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "easy to use",
+    "review": "easy to use, suitable for almost start up",
+    "date": "2023-03-13",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I would recommend this for team contact",
+    "review": "My team use this to communicate and I think this functions quite well, I like how we can create our own sticker using Slack and the thread function makes it my favorite communication app to use",
+    "date": "2023-03-10",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack Huddle is the worst",
+    "review": "Slack Huddle is the worst, no notification option. We are missing Calls contantly...",
+    "date": "2023-02-28",
+    "source": "trustpilot"
+  },
+  {
+    "title": "One of the best team communication…",
+    "review": "One of the best team communication platforms!",
+    "date": "2023-02-22",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Resource hog.",
+    "review": "Slack is built on Electron and is a huge resource hog. Wonder why you're machine is running slow? It's probably Slack. It really needn't be this resource intensive.Also, replying to messages is just annoying in/out of thread. Code highlighting is the only thing I find useful above other apps.",
+    "date": "2023-02-15",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack is NOT intuitive",
+    "review": "Slack is NOT intuitive. Is it really so difficult to create a new teams channel?",
+    "date": "2023-02-14",
+    "source": "trustpilot"
+  },
+  {
+    "title": "That was the best solution for teamwork",
+    "review": "That was the best solution for teamworkI really love what Slack did for corporate work. That is super useful to gather all my projects in the same space in a very convenient workflow",
+    "date": "2023-01-30",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Paid Subscriber: Great Experience for 4+ Years",
+    "review": "Been using it as a paid subscriber (and free for another company) for years. It's great for communication and support for our team. Can't wait to see more.",
+    "date": "2023-01-26",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Simplistic interface",
+    "review": "Simplistic interface, easy to use, and an incredibly helpful tool. I use slack everyday, never had issues with it.",
+    "date": "2023-01-17",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Spack",
+    "review": "My experience with slack is a bad one, bare with me here. I haven't used the software itself, but my reasoning is legit. advertising. It's terrible.You've prevented me from even looking into your company as an option, the ads I hear are utterly awful, and being part of your business model gives me grounds to review.I'd rather use anything else, MICROSOFT TEAMS, because they don't need to skull rag their potential base with bad ads. I won't even buy shares because your ads make you seem desperate and soon your ideas will be outsourced.",
+    "date": "2023-01-14",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Simple but lacking in advanced features",
+    "review": "I have been using Slack for my team's communication and collaboration needs for the past few months and overall, I have mixed feelings about it. On one hand, I love how simple and easy it is to use. The interface is clean and intuitive, and it is easy for everyone on the team to get up to speed on how to use it.However, I do have some issues with Slack's limitations. It feels like the platform is stuck in the past in some ways and doesn't offer as many features as some of its competitors. For example, there is no built-in video conferencing or screen sharing, which can be frustrating when trying to collaborate remotely, while I appreciate Slack's simplicity, I do wish it offered more advanced features. If you are looking for a straightforward communication tool, it might be a good fit. But if you need something more robust, you may want to consider looking elsewhere.",
+    "date": "2023-01-01",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Slack with huddle is a piece of garbadge.",
+    "review": "huddle. I hate it so much. The most useless feature.I don't like its general lookI don't like how its call notifiction worksI don't like that its somewhere in the cornerI don't like that it makes webcam window small and squaredAnd particullary I hate that it eats so much of my laptops resources that I can't do anything beside looking at slacks window. Screen sharing is a lagshow.At this point, I could switch to ms teams or google chats. (which I do for all external calls)Anything is better. And I haven't heared anything positiv from my friends/collgues either. (Except a couple of developers and PMs, but those guys are masochists anyway, so that doesn't count)",
+    "date": "2022-12-02",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Absolutely a lifesaver",
+    "review": "Absolutely a lifesaver. I don't know how our remote team would stay in touch without it.",
+    "date": "2022-10-14",
+    "source": "trustpilot"
+  },
+  {
+    "title": "A tool to collaborate with team",
+    "review": "A promising tool to interact with your team on daily basis. You can easily share files, transfer data and the most important part is we can share screen with our teammates.",
+    "date": "2022-09-20",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Great tool for Communication",
+    "review": "I have used Slack in my previous organization. It is an excellent tool for communication within the organization and a professional tool that handle all my communication need.",
+    "date": "2022-09-20",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Great tool for communication",
+    "review": "This is a great tool for teamwork and communication, it allows you to personalize it and create channels. It is very easy to get used to it but also adaptable. I have used the app for over a year and it works amazing.",
+    "date": "2022-09-13",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Call features not working properly",
+    "review": "Good app for chatting with colleagues, however lately there are many issues with group calls. The connection can either not be established or it disconnects all the time even though the internet connection is stable. Instead of that we need to use Huddle, but that is not always practical for obvious reasons.",
+    "date": "2022-09-03",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Such a great app",
+    "review": "Such a great app. Sometimes the 'latest messages' is stacked to the screen and cant see the latest message. On Ubuntu OS.",
+    "date": "2022-08-30",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Excellent for group chats with colleagues",
+    "review": "One of the best for communication with colleagues. Slack has all the necessary features. I use it mostly in a browser and I find it especially practical to see the comments on the right in a separate window. You should definitely try it if you haven't used it before.",
+    "date": "2022-07-21",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I love it",
+    "review": "I love it. I think it's the best tool for corporate communication.",
+    "date": "2022-06-28",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Using it everyday",
+    "review": "Using it everyday, nice and reliable chat program.",
+    "date": "2022-06-24",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Simple",
+    "review": "Easy to use solution for workplace communication. Takes very little time to get used to. I like how you can write in the main section and respond to a second thread on the side.",
+    "date": "2022-06-24",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Usefu and comfortablel",
+    "review": "Usefu and comfortablel, but sometimes lagging",
+    "date": "2022-06-17",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Definitely the best platform for team…",
+    "review": "Definitely the best platform for team communication. It is very light and easy to use. I am very glad that there is such a program that allows you to separate personal and work communication. Highly recommend!",
+    "date": "2022-05-24",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Very good free features",
+    "review": "Very good free features, even better when paid.",
+    "date": "2022-05-09",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Great for the inner conversation",
+    "review": "Great for the inner conversation in the company",
+    "date": "2022-04-27",
+    "source": "trustpilot"
+  },
+  {
+    "title": "I think it's good but whatsapp is…",
+    "review": "I think it's good but whatsapp is better for international clients",
+    "date": "2022-04-26",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Very Useful",
+    "review": "I love how easy is to chat with all my collegues, but it was kind of hard to get use to it.",
+    "date": "2022-04-22",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Best tool for team collaboration",
+    "review": "This is most amazing tool that I have used for team communication. It is light, super fast and improved our team collaboration to a whole new level",
+    "date": "2022-04-11",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Alternate to email communication",
+    "review": "This is the most amazing team communication tool that i have used in a long time. For us gone are the days of email communication, we now rely solely on slack for this.",
+    "date": "2022-04-07",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Very user friendly",
+    "review": "American Colleagues recommended to use Slack for work communications and it turned out to be really effective and very user friendly. No special instuctions needed, everything is clear from the first minute",
+    "date": "2022-03-30",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Best of the best",
+    "review": "It pains my soul that Salesforce, which is root-of-all-evil adjacent owns this lovely nugget, but I concede, they have not destroyed it (yet) and for that I'm grateful. Slack is the benchmark platform by which all other business communication tools can be measured. So far, nothing else comes close. 🙇",
+    "date": "2022-03-19",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Good service, with only a minor bug or two",
+    "review": "The university where I work and study has been using Slack quite broadly for the past few years, and overall I quite like it. Some things are a little weird and buggy, like how I sometimes still get notifications in some places for a workspace I've muted everywhere (and I triple checked!), but that's only a minor annoyance. I would love it if they added a gif search tool like many other apps have these days. Granted the folks I work with are a pretty goofy bunch, so I don't know how popular such a feature would be in more serious working cultures, but several have agreed with me that an easy way to use funny gif reactions would be great.",
+    "date": "2022-02-26",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Nice software",
+    "review": "Nice software. Helpful for collaboration across the team.",
+    "date": "2022-02-18",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Good app",
+    "review": "Good app. Messages, calls, reminders, meetings... all is working good and usually without issues.Good luck team working on continues improvement of the app",
+    "date": "2022-02-02",
+    "source": "trustpilot"
+  },
+  {
+    "title": "Very useful when working in large teams",
+    "review": "At this point, the best communicator on the market (although it's still not perfect).  I hope there will be fewer problems in calling through Slack in the future. Currently, this option doesn't quite work.",
+    "date": "2022-01-05",
+    "source": "trustpilot"
+  }
+]
